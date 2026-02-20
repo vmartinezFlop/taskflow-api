@@ -1,0 +1,1 @@
+MONGODB_CONNECTION_STRING = "mongodb+srv://admin:admin@taskflowcluster.rvncuc6.mongodb.net/?retryWrites=true&w=majority"
